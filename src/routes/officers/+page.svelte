@@ -54,9 +54,21 @@
 <section class="container py-14 max-w-4xl space-y-10">
 	<!-- How Officers Add Events -->
 	<div class="card-surface p-6 sm:p-8 space-y-4">
-		<h2 class="text-2xl font-serif font-bold text-ink">How Officers Add New Events</h2>
+		<div class="flex flex-wrap items-center justify-between gap-4">
+			<h2 class="text-2xl font-serif font-bold text-ink">How Officers Add New Events</h2>
+			{#if clubInfo.googleSheetEditUrl}
+				<a
+					href={clubInfo.googleSheetEditUrl}
+					target="_blank"
+					rel="noreferrer"
+					class="btn-seal text-xs sm:text-sm py-2.5 px-5"
+				>
+					Open Events Google Sheet →
+				</a>
+			{/if}
+		</div>
 		<p class="text-sm text-stone-600 leading-relaxed">
-			Once our club Google Sheet is connected, any officer can add or update events on the website in two ways:
+			Our website is connected to the official <strong>Chinese Tea Club at UTD - Website Events</strong> Google Sheet. Any officer with edit access can add or update events in two ways:
 		</p>
 
 		<div class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2">

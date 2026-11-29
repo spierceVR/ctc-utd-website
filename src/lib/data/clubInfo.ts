@@ -35,10 +35,13 @@ export const clubInfo = {
 		emailAddress: 'ctc.utd@gmail.com'
 	},
 	/**
-	 * Paste your published Google Sheet CSV URL here:
-	 * (In Google Sheets: File -> Share -> Publish to web -> Select sheet & "Comma-separated values (.csv)" -> Publish)
+	 * Official CTC UTD Website Events Google Sheet CSV endpoint:
+	 * Spreadsheet: https://docs.google.com/spreadsheets/d/1oDyqk54cW5CPhJz6BpLzCGdxXVGk7wyp8H6qpHa979o/edit
 	 */
-	googleSheetCsvUrl: '',
+	googleSheetCsvUrl:
+		'https://docs.google.com/spreadsheets/d/1oDyqk54cW5CPhJz6BpLzCGdxXVGk7wyp8H6qpHa979o/gviz/tq?tqx=out:csv&sheet=Events',
+	googleSheetEditUrl:
+		'https://docs.google.com/spreadsheets/d/1oDyqk54cW5CPhJz6BpLzCGdxXVGk7wyp8H6qpHa979o/edit',
 	quickLinks: [
 		{
 			title: 'Join Our Discord Server',
