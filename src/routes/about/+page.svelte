@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { base } from '$app/paths';
 	import Hero from '$lib/components/Hero.svelte';
 	import { clubInfo } from '$lib/data/clubInfo';
 </script>
@@ -21,7 +22,7 @@
 				{clubInfo.purpose}
 			</p>
 			<p class="text-sm text-stone-600">
-				<strong>Weekly Meetings:</strong> Wednesdays 1:00–3:00 PM on the SU Green (or Student Union 2nd Floor Atrium).
+				<strong>Weekly Meetings:</strong> Wednesdays 1:00–3:00 PM. Campus locations vary — check Discord or Instagram for each week’s spot.
 			</p>
 		</div>
 
@@ -30,11 +31,8 @@
 			<p class="text-sm text-stone-600 mb-3">
 				{clubInfo.membership.eligibility}
 			</p>
-			<p class="text-base font-semibold text-seal-red mb-4">
+			<p class="text-base font-semibold text-seal-red">
 				Annual Dues: {clubInfo.membership.annualDues}
-			</p>
-			<p class="text-xs text-stone-500">
-				Advised by <strong>{clubInfo.advisor.name}</strong> and supported by the <strong>{clubInfo.advisor.partnerOrg}</strong>.
 			</p>
 		</div>
 	</div>
@@ -55,11 +53,21 @@
 	<!-- Single Clean Constitution Document -->
 	<div id="constitution">
 		<div class="card-surface p-6 sm:p-10">
-			<div class="border-b border-stone-200 pb-4 mb-6">
-				<h2 class="text-2xl sm:text-3xl font-serif font-bold text-ink">
-					Chinese Tea Club Constitution
-				</h2>
-				<p class="text-xs text-stone-500 mt-1">Adopted {clubInfo.constitution.date}</p>
+			<div class="border-b border-stone-200 pb-4 mb-6 flex flex-wrap items-center justify-between gap-4">
+				<div>
+					<h2 class="text-2xl sm:text-3xl font-serif font-bold text-ink">
+						Chinese Tea Club Constitution
+					</h2>
+					<p class="text-xs text-stone-500 mt-1">Adopted {clubInfo.constitution.date}</p>
+				</div>
+				<a
+					href="{base}{clubInfo.constitution.documentUrl}"
+					target="_blank"
+					rel="noreferrer"
+					class="text-xs sm:text-sm font-semibold text-seal-red hover:underline"
+				>
+					Open Full Document (.txt) →
+				</a>
 			</div>
 
 			<div class="space-y-6 text-sm text-stone-700 leading-relaxed">

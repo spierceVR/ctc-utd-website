@@ -27,14 +27,14 @@
 
 <Hero
 	title="Schedule &amp; Calendar"
-	subtitle="We meet every Wednesday from 1:00–3:00 PM on the SU Green, plus special tastings and campus events."
+	subtitle="We meet every Wednesday from 1:00–3:00 PM, plus special tastings and campus events."
 />
 
 <section class="container py-14 md:py-16 max-w-3xl">
 	<div class="card-surface p-6 mb-8 border-l-4 border-l-seal-red">
 		<h2 class="text-xl font-serif font-bold text-ink">Weekly Tea Gatherings</h2>
 		<p class="text-sm text-stone-600 mt-1">
-			<strong>Every Wednesday · 1:00 PM – 3:00 PM</strong> at the SU Green (or Student Union 2nd Floor Atrium).
+			<strong>Every Wednesday · 1:00 PM – 3:00 PM</strong> (locations vary across campus — check Discord or Instagram each week).
 			1:00–2:00 PM Quiet Gongfu Tea Session · 2:00–3:00 PM Social Hour.
 		</p>
 	</div>

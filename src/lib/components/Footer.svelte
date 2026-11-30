@@ -14,7 +14,7 @@
 				/>
 				<div>
 					<h3 class="text-lg font-serif font-bold text-white">Chinese Tea Club at UT Dallas</h3>
-					<p class="text-xs text-stone-400">Wednesdays 1:00–3:00 PM · SU Green</p>
+					<p class="text-xs text-stone-400">Wednesdays 1:00–3:00 PM</p>
 				</div>
 			</div>
 
@@ -37,9 +37,8 @@
 			</div>
 		</div>
 
-		<div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-stone-400">
+		<div class="pt-6 text-xs text-stone-400">
 			<p>&copy; {new Date().getFullYear()} Chinese Tea Club at UT Dallas.</p>
-			<p>Advised by {clubInfo.advisor.name} &middot; Supported by the UT Dallas Center for Asian Studies</p>
 		</div>
 	</div>
 </footer>

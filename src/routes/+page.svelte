@@ -18,7 +18,7 @@
 	<title>Chinese Tea Club at UT Dallas</title>
 	<meta
 		name="description"
-		content="Official Chinese Tea Club at UT Dallas (@teaclub.utd). Join us Wednesdays 1–3 PM on the SU Green for tea and community."
+		content="Official Chinese Tea Club at UT Dallas (@teaclub.utd). Join us Wednesdays 1–3 PM for tea and community."
 	/>
 </svelte:head>
 
@@ -37,7 +37,7 @@
 			{clubInfo.purpose}
 		</p>
 		<p class="text-sm font-medium text-seal-red mb-8">
-			Wednesdays · 1:00 PM – 3:00 PM · SU Green &amp; Student Union Atrium
+			Wednesdays · 1:00 PM – 3:00 PM · Check Discord or Instagram for weekly campus locations
 		</p>
 
 		<div class="flex flex-wrap justify-center gap-3.5">
@@ -81,7 +81,7 @@
 				Social Hour &amp; Study
 			</h3>
 			<p class="text-sm text-stone-600">
-				Hang out with friends on the SU Green, keep steeping tea, play board games or mahjong, or study between classes.
+				Hang out with friends, keep steeping tea, play board games or mahjong, or study between classes.
 			</p>
 		</div>
 

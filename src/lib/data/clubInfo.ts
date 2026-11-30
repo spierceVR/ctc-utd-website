@@ -12,8 +12,8 @@ export const clubInfo = {
 		time: '1:00 PM – 3:00 PM',
 		quietSession: '1:00 PM – 2:00 PM · Quiet Tea Session & Gongfu (功夫) Tea Ceremony',
 		socialHour: '2:00 PM – 3:00 PM · Social Hour (Hang out, drink tea, play games, or study)',
-		primaryLocation: 'SU Green & Student Union 2nd Floor Atrium',
-		secondaryLocations: ['ECSW Courtyard', 'Eugene McDermott Library', 'Student Union Rooms']
+		primaryLocation: 'Campus locations vary (check Discord or Instagram for each week’s spot)',
+		secondaryLocations: ['SU Green', 'Student Union 2nd Floor Atrium', 'ECSW Courtyard', 'Eugene McDermott Library']
 	},
 	membership: {
 		annualDues: '$10 / academic year',
@@ -125,7 +125,7 @@ export const clubInfo = {
 			role: 'Financial Director',
 			chineseTitle: '财务总监',
 			icon: 'coins',
-			summary: 'Membership dues ($10/yr), SOC funding, donations & accounting',
+			summary: 'Membership dues, SOC funding, donations & accounting',
 			duties: [
 				'Handles and facilitates all $10 annual membership fee transactions, donations, and expenses.',
 				'Requests funding from the Student Organization Center (SOC) and tracks budgets.',
@@ -225,6 +225,7 @@ export const clubInfo = {
 	],
 	constitution: {
 		date: 'August 28, 2025',
+		documentUrl: '/Chinese-Tea-Club-Constitution.txt',
 		articles: [
 			{
 				number: 'Article I',
