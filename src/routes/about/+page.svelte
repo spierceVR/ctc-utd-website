@@ -14,27 +14,29 @@
 />
 
 <section class="container py-14 md:py-16 max-w-4xl space-y-14">
-	<!-- Purpose & Membership -->
-	<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-		<div>
-			<h2 class="text-2xl font-serif font-bold text-ink mb-3">Our Purpose</h2>
-			<p class="text-stone-700 leading-relaxed mb-4">
-				{clubInfo.purpose}
-			</p>
-			<p class="text-sm text-stone-600">
-				<strong>Weekly Meetings:</strong> Wednesdays 1:00–3:00 PM. Campus locations vary — check Discord or Instagram for each week’s spot.
-			</p>
-		</div>
+	<!-- Purpose -->
+	<div>
+		<h2 class="text-2xl font-serif font-bold text-ink mb-3">Our Purpose</h2>
+		<p class="text-stone-700 leading-relaxed mb-4">
+			{clubInfo.purpose}
+		</p>
+		<p class="text-sm text-stone-600">
+			<strong>Weekly Meetings:</strong> Wednesdays 1:00–3:00 PM. Campus locations vary — check Discord or Instagram for each week’s spot.
+		</p>
+	</div>
 
-		<div class="card-surface p-6">
-			<h2 class="text-2xl font-serif font-bold text-ink mb-2">Membership</h2>
-			<p class="text-sm text-stone-600 mb-3">
-				{clubInfo.membership.eligibility}
-			</p>
-			<p class="text-base font-semibold text-seal-red">
-				Annual Dues: {clubInfo.membership.annualDues}
-			</p>
-		</div>
+	<!-- Membership -->
+	<div class="card-surface p-6 sm:p-8">
+		<h2 class="text-2xl font-serif font-bold text-ink mb-3">Membership</h2>
+		<p class="text-sm text-stone-600 mb-4">
+			{clubInfo.membership.eligibility}
+		</p>
+		<p class="text-base font-semibold text-seal-red mb-2">
+			Annual Dues: {clubInfo.membership.annualDues}
+		</p>
+		<p class="text-sm text-stone-700 leading-relaxed">
+			{clubInfo.membership.dropInOption}
+		</p>
 	</div>
 
 	<!-- Officers -->

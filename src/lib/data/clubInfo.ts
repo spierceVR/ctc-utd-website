@@ -17,6 +17,8 @@ export const clubInfo = {
 	},
 	membership: {
 		annualDues: '$10 / academic year',
+		dropInOption:
+			'Not ready to commit yet? We also offer a try-before-you-buy option: pay $2 per meeting you attend, and every meeting fee counts toward your $10 annual dues if you decide to become an official member later.',
 		eligibility:
 			'Open to all UT Dallas students, faculty, and staff regardless of background or prior tea experience.',
 		perks: [
